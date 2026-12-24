@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.auth-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f5f7fa;
+}
+
+/* LEFT BRANDING SECTION */
+
+.auth-branding {
+  width: 55%;
+  min-height: 100vh;
+
+  background:
+    linear-gradient(rgba(5, 15, 35, 0.75), rgba(5, 15, 35, 0.85)),
+    url("/observatory.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  padding: 60px;
+}
+
+.brand-content {
+  max-width: 550px;
+}
+
+.brand-content h1 {
+  font-size: 60px;
+  letter-spacing: 5px;
+  margin-bottom: 25px;
+}
+
+.brand-content h2 {
+  font-size: 32px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.brand-content p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #d0d8e8;
+}
+
+/* RIGHT AUTHENTICATION SECTION */
+
+.auth-form-section {
+  width: 45%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+  background-color: #f5f7fa;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .auth-branding {
+    display: none;
+  }
+
+  .auth-form-section {
+    width: 100%;
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-form-section {
+    padding: 16px;
+  }
+
+  .brand-content h1 {
+    font-size: 42px;
+  }
+}
