@@ -23,17 +23,3 @@ dist-ssr
 *.sln
 *.sw?
 
-# Environment variables (secrets)
-.env
-.env.*
-!.env.example
-
-# Python backend
-__pycache__/
-*.py[cod]
-venv/
-.venv/
-env/
-
-# Database files (if generated locally)
-*.db
